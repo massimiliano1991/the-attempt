@@ -571,7 +571,7 @@ form{max-width:40em}
 <!-- CORTO: chi torna dalla sua anteprima scrive nome, email e note; il posto lo sa già il campo nascosto «anteprima». Bellezza g1708. E in «Come funziona» i passi che ha già alle spalle si chiudono e il 4 si accende (ol.passi.a-punto). Bellezza g1714 -->
 <script>(function(){try{var f=document.getElementById("modulo"),n=document.getElementById("noto");if(!f||!n||!f.querySelector('input[name="anteprima"]'))return;
 f.classList.add("corto");n.hidden=false;
-var o=document.querySelector("ol.passi");if(o)o.classList.add("a-punto");
+var o=document.querySelector("ol.passi");if(o){o.classList.add("a-punto");var q=o.children[3]&&o.children[3].querySelector("span");if(q&&document.getElementById("scrivimi")){var r=document.createElement("a");r.href="#scrivimi";r.textContent="Per dirmi di sì, scrivetemi qui sotto.";q.appendChild(document.createTextNode(" "));q.appendChild(r);}}
 var c=document.getElementById("cta"),a=document.querySelector("#appiglio a"),h=document.querySelector("#scrivimi h2"),sub=document.querySelector("#scrivimi .sub");
 if(c&&a)a.textContent=c.textContent;if(c&&h)h.textContent=c.textContent;if(sub)sub.textContent="Bastano il nome e un modo per rispondervi.";
 n.querySelector(".altro").addEventListener("click",function(){f.classList.remove("corto");n.hidden=true;
